@@ -4,8 +4,36 @@ Mapping your entity classes to your database has never been that easy.
 
 Initialize a connection, declare the mapper in your entity class and you're ready to operate:
 
+```PHP Book.php
+namespace My\Model;
+
+class Book extends Entity
+{
+    /**
+     * @field incremented
+     * @primary
+     */
+    public $id;
+
+    /**
+     * @field
+     * @type integer
+     */
+    protected $title;
+    /**
+     * @field
+     * @type string
+     */
+    protected $author;
+
+    /**
+    ... getters, setters and business part
+     */
+}
+```
+
 ```PHP
-<?php
+<?php index.php
 
 use My\Model\Book;
 
